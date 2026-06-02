@@ -1,4 +1,3 @@
-# saudefacil
 # SaúdeFácil
 
 Sistema de gerenciamento de medicamentos desenvolvido com Python e Django.
